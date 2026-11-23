@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Palindrom or not </title>
+</head>
+<body>
+    <script>
+        let str = "MALAYALAM";
+let rev = "";
+let i = str.length - 1;
+
+do {
+    rev += str[i];
+    i--;
+} while (i >= 0);
+
+if (str === rev) {
+    console.log("Palindrome");
+} else {
+    console.log("Not Palindrome");
+}
+    </script>
+</body>
+</html>
