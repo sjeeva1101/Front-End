@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head><title>Program 11</title></head>
+<body>
+<script>
+function series() {
+    let n = 1, total = 0;
+    while (n <= 7) {
+        let fact = 1;
+        for (let j = 1; j <= n; j++) fact *= j;
+        let term = n / fact;
+        console.log(n + "/" + n + "! =", term);
+        total += term;
+        n += 2;
+    }
+    console.log("Total:", total);
+}
+series();
+</script>
+</body>
+</html>

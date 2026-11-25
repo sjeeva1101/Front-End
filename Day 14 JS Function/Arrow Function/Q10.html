@@ -1,0 +1,21 @@
+
+<!DOCTYPE html>
+<html>
+<head><title>Arrow Program 10</title></head>
+<body>
+<script>
+const series = () => {
+    let total = 0;
+    for (let n = 0; n <= 8; n += 2) {
+        let fact = 1;
+        for (let j = 1; j <= n; j++) fact *= j;
+        let term = n / fact;
+        console.log(n + "/" + n + "! =", term);
+        total += term;
+    }
+    console.log("Total:", total);
+};
+series();
+</script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+
+<!DOCTYPE html>
+<html>
+<head><title>Arrow Program 15</title></head>
+<body>
+<script>
+const armstrong = () => {
+    let n = 153, temp = n, sum = 0;
+    do {
+        let digit = temp % 10;
+        sum += digit ** 3;
+        temp = Math.floor(temp / 10);
+    } while (temp > 0);
+    console.log(sum === n ? "Armstrong Number" : "Not Armstrong");
+};
+armstrong();
+</script>
+</body>
+</html>

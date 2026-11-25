@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Program 3</title>
+</head>
+<script>
+function series() {
+    let i = 1, fact = 1, total = 0;
+    do {
+    fact *= i;
+    total += i / fact;
+    console.log(i / fact);
+    i++;
+    } while (i <= 5);
+    console.log(total);
+}
+series();
+</script>
+</body>
+</html>

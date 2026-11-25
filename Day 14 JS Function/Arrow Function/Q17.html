@@ -1,0 +1,20 @@
+
+<!DOCTYPE html>
+<html>
+<head><title>Arrow Program 17</title></head>
+<body>
+<script>
+const fibonacci = () => {
+    let a = 0, b = 1, count = 0;
+    while (count < 10) {
+        console.log(a);
+        let next = a + b;
+        a = b;
+        b = next;
+        count++;
+    }
+};
+fibonacci();
+</script>
+</body>
+</html>
