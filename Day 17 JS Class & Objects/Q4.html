@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Employee Manager</title>
+</head>
+<body>
+<script>
+class Employee {
+    constructor(name, salary) {
+        this.name = name;
+        this.salary = salary;
+    }
+    getDetails() {
+        console.log("Name:", this.name);
+        console.log("Salary:", this.salary);
+    }
+}
+class Manager extends Employee {
+    constructor(name, salary, department) {
+        super(name, salary);
+        this.department = department;
+    }
+    getDetails() {
+        super.getDetails();
+        console.log("Department:", this.department);
+    }
+}
+let manager1 = new Manager("Alex", 60000, "IT");
+manager1.getDetails();
+</script>
+</body>
+</html>

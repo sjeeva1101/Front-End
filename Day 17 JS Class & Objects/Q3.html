@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bank Account</title>
+</head>
+<body>
+<script>
+class BankAccount {
+    constructor(accountHolder, balance) {
+        this.accountHolder = accountHolder;
+        this.balance = balance;
+    }
+    deposit(amount) {
+        this.balance += amount;
+        console.log("Deposited:", amount);
+    }
+    withdraw(amount) {
+        if (amount <= this.balance) {
+            this.balance -= amount;
+            console.log("Withdrawn:", amount);
+        }
+        else {
+            console.log("Insufficient Balance");
+        }
+    }
+    checkBalance() {
+        console.log("Account Holder:", this.accountHolder);
+        console.log("Balance:", this.balance);
+    }
+}
+let account1 = new BankAccount("Alex", 10000);
+account1.checkBalance();
+account1.deposit(5000);
+account1.withdraw(3000);
+account1.checkBalance();
+</script>
+</body>
+</html>

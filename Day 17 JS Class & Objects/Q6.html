@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Electric Car</title>
+</head>
+<body>
+<script>
+class Vehicle {
+    constructor(brand, speed) {
+        this.brand = brand;
+        this.speed = speed;
+    }
+    accelerate(value) {
+        this.speed += value;
+        console.log("Current Speed:", this.speed);
+    }
+}
+class ElectricCar extends Vehicle {
+    constructor(brand, speed, batteryLevel) {
+        super(brand, speed);
+        this.batteryLevel = batteryLevel;
+    }
+    chargeBattery() {
+        this.batteryLevel = 100;
+        console.log("Battery Fully Charged");
+    }
+}
+let car1 = new ElectricCar("Tesla", 60, 40);
+console.log("Brand:", car1.brand);
+console.log("Battery:", car1.batteryLevel);
+car1.accelerate(20);
+car1.chargeBattery();
+console.log("Battery Level:", car1.batteryLevel);
+</script>
+</body>
+</html>

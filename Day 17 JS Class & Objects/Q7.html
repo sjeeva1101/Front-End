@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Admin</title>
+</head>
+<body>
+<script>
+class User {
+    constructor(username) {
+        this.username = username;
+    }
+    login() {
+        console.log(this.username + " logged in successfully");
+    }
+}
+class Admin extends User {
+    login() {
+        console.log("Admin " + this.username +
+        " logged in successfully");
+    }
+    deleteUser(username) {
+        console.log("User " + username + " deleted successfully");
+    }
+}
+let user1 = new User("Alex");
+let admin1 = new Admin("Jeeva");
+user1.login();
+admin1.login();
+admin1.deleteUser("John");
+</script>
+</body>
+</html>

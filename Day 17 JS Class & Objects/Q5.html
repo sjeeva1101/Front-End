@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Shape Rectangle</title>
+</head>
+<body>
+<script>
+class Shape {
+    getArea() {
+        return 0;
+    }
+}
+class Rectangle extends Shape {
+    constructor(length, width) {
+        super();
+        this.length = length;
+        this.width = width;
+    }
+    getArea() {
+        return this.length * this.width;
+    }
+}
+let shape1 = new Shape();
+let rectangle1 = new Rectangle(10, 5);
+console.log("Shape Area:", shape1.getArea());
+console.log("Rectangle Area:", rectangle1.getArea());
+</script>
+</body>
+</html>
