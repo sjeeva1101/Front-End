@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<body>
+<script>
+function add(...numbers) {
+    return numbers.reduce((sum, x) => sum + x, 0);
+}
+console.log(add(10, 20, 30));
+console.log(add(5, 10, 15, 20, 25));
+</script>
+</body>
+</html>
