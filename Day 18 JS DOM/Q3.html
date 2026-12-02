@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Question 3</title>
+</head>
+<body>
+    <p>Paragraph One</p>
+    <p>Paragraph Two</p>
+    <p>Paragraph Three</p>
+    <p>Paragraph Four</p>
+    <button onclick="changeColor()">Change Color</button>
+    <script>
+        function changeColor() {
+            let p = document.getElementsByTagName("p");
+            for (let i = 0; i < p.length; i++) {
+                p[i].style.color = "Blue";
+            }
+        }
+    </script>
+</body>
+</html>

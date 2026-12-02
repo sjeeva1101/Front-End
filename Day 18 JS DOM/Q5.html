@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Question 5</title>
+</head>
+<body>
+    <p class="para">First Paragraph</p>
+    <p class="para">Second Paragraph</p>
+    <p class="para">Third Paragraph</p>
+    <button onclick="changeBackground()">Change Background</button>
+    <script>
+        function changeBackground() {
+            let p = document.getElementsByClassName("para");
+
+            for (let i = 0; i < p.length; i++) {
+                p[i].style.backgroundColor = "yellow";
+            }
+        }
+    </script>
+</body>
+</html>

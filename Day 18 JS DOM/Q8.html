@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Question 8</title>
+</head>
+<body>
+    <p class="text">HTML</p>
+    <p class="text">CSS</p>
+    <p class="text">JavaScript</p>
+    <p class="text">Python</p>
+    <p class="text">Java</p>
+    <button onclick="changeStyle()">Change Style</button>
+    <script>
+        function changeStyle() {
+            let p = document.querySelectorAll(".text");
+
+            for (let i = 0; i < p.length; i++) {
+                p[i].style.color = "blue";
+                p[i].style.fontStyle = "italic";
+            }
+        }
+    </script>
+</body>
+</html>

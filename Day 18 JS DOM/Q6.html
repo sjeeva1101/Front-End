@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Question 6</title>
+</head>
+<body>
+    <button class="btn">Button 1</button>
+    <button class="btn">Button 2</button>
+    <button class="btn">Button 3</button>
+    <button class="btn">Button 4</button>
+    <br><br>
+    <button onclick="disableButtons()">Disable All</button>
+    <script>
+        function disableButtons() {
+            let b = document.getElementsByClassName("btn");
+
+            for (let i = 0; i < b.length; i++) {
+                b[i].disabled = true;
+            }
+        }
+    </script>
+</body>
+</html>
