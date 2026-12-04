@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mouse Hover</title>
+
+    <style>
+        #box {
+            width: 200px;
+            height: 100px;
+            background-color: lightblue;
+            text-align: center;
+            padding-top: 40px;
+        }
+    </style>
+</head>
+<body>
+    <div id="box">Move Mouse Here</div>
+    <script>
+        let box = document.getElementById("box");
+        box.onmouseover = function() {
+        box.style.backgroundColor = "yellow";
+        }
+    </script>
+</body>
+</html>

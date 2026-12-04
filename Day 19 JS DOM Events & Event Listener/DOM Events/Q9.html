@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Change Image</title>
+</head>
+<body>
+    <img id="image"
+         src="https://placehold.co/200x120/2563eb/ffffff?text=Image+1"
+         width="200">
+    <br><br>
+    <button id="btn">Change Image</button>
+    <script>
+        document.getElementById("btn").onclick = function() {
+        document.getElementById("image").src = "https://placehold.co/200x120/16a34a/ffffff?text=Image+2";
+        };
+    </script>
+</body>
+</html>

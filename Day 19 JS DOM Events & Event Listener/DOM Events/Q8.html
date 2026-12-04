@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hide and Show</title>
+</head>
+<body>
+    <p id="para">Welcome to JavaScript DOM Events!</p>
+    <button id="btn">Hide / Show</button>
+    <script>
+        document.getElementById("btn").onclick = function() {
+            let p = document.getElementById("para");
+            if (p.style.display === "none") {
+                p.style.display = "block";
+            } else {
+                p.style.display = "none";
+            }
+        }
+    </script>
+</body>
+</html>

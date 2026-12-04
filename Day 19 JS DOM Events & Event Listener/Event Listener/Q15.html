@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Live Input Display</title>
+</head>
+<body>
+    <input type="text" id="input" placeholder="Type something">
+    <p id="result"></p>
+    <script>
+        document.getElementById("input").addEventListener("input", function() {
+            document.getElementById("result").innerHTML =
+            this.value;
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Focus and Blur</title>
+</head>
+<body>
+    <input type="text" id="input" placeholder="Enter your name">
+    <script>
+        let input = document.getElementById("input");
+        input.onfocus = function() {
+        input.style.border = "2px solid blue";
+        }
+        input.onblur = function() {
+        input.style.border = "1px solid black";
+        }
+    </script>
+</body>
+</html>

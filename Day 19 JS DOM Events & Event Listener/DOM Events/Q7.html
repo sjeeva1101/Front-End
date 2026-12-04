@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Keyboard Event</title>
+</head>
+<body>
+    <input type="text" id="input" placeholder="Press any key">
+    <p id="result"></p>
+    <script>
+        document.getElementById("input").onkeydown = function(event) {
+        document.getElementById("result").innerHTML = "Key Pressed: " + event.key;
+        }
+    </script>
+</body>
+</html>

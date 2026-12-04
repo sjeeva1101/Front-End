@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Show Input Value</title>
+</head>
+<body>
+    <input type="text" id="name" placeholder="Enter your name">
+    <button id="btn">Submit</button>
+    <p id="result"></p>
+    <script>
+        document.getElementById("btn").onclick = function() {
+            let value = document.getElementById("name").value;
+            document.getElementById("result").innerHTML = "Your Name: " + value;
+        }
+    </script>
+</body>
+</html>
