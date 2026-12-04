@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Callback 5</title>
+</head>
+<body>
+    <h2>Remove Negative Numbers</h2>
+    <script>
+        function removeNegative(arr, callback) {
+            callback(arr);
+        }
+        function removeValues(arr) {
+            let result = arr.filter(function(num) {
+                return num >= 0;
+            });
+            console.log(result);
+        }
+        removeNegative([10, -5, 20, -8, 30, -2], removeValues);
+    </script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SetInterval 3</title>
+</head>
+<body>
+    <h2>Print Numbers</h2>
+    <script>
+        let num = 1;
+        let timer = setInterval(function() {
+            console.log(num);
+            num++;
+            if (num > 5) {
+                clearInterval(timer);
+            }
+        }, 1000);
+    </script>
+</body>
+</html>

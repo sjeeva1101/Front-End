@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Callback 3</title>
+</head>
+<body>
+    <h2>Double Array Elements</h2>
+    <script>
+        function processArray(arr, callback) {
+            callback(arr);
+        }
+        function doubleElements(arr) {
+            let result = arr.map(function(num) {
+                return num * 2;
+            });
+            console.log(result);
+        }
+        processArray([1, 2, 3, 4, 5], doubleElements);
+    </script>
+</body>
+</html>

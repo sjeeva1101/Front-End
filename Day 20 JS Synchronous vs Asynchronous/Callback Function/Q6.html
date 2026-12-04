@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Callback 6</title>
+</head>
+<body>
+    <h2>Voting Eligibility</h2>
+    <script>
+        function checkEligibility(age, callback) {
+            callback(age);
+        }
+        function checkVote(age) {
+            if (age >= 18) {
+                console.log("Eligible to Vote");
+            } else {
+                console.log("Not Eligible to Vote");
+            }
+        }
+        checkEligibility(20, checkVote);
+    </script>
+</body>
+</html>

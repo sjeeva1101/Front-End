@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SetInterval 5</title>
+</head>
+<body>
+    <h2>Stop Interval</h2>
+    <script>
+        let timer = setInterval(function() {
+            console.log("Hello");
+        }, 1000);
+        setTimeout(function() {
+            clearInterval(timer);
+            console.log("Interval Stopped");
+        }, 5000);
+    </script>
+</body>
+</html>

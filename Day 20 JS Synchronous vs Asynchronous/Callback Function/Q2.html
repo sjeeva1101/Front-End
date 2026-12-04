@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Callback 2</title>
+</head>
+<body>
+    <h2>Greet User</h2>
+    <script>
+        function greetUser(name, callback) {
+            callback(name);
+        }
+        function welcome(name) {
+            console.log("Welcome " + name);
+        }
+        greetUser("Vetri", welcome);
+    </script>
+</body>
+</html>
