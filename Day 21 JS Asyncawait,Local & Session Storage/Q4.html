@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Async Task 4</title>
+</head>
+<body>
+    <h2>Order Processing</h2>
+    <script>
+        function delay() {
+            return new Promise(resolve => {
+                setTimeout(resolve, 1000);
+            });
+        }
+        async function getOrder() {
+            await delay();
+            return "Order received";
+        }
+        async function processOrder() {
+            await delay();
+            return "Order processed";
+        }
+        async function deliverOrder() {
+            await delay();
+            return "Order delivered";
+        }
+        async function orderProcess() {
+            let order = await getOrder();
+            console.log(order);
+            let process = await processOrder();
+            console.log(process);
+            let delivery = await deliverOrder();
+            console.log(delivery);
+        }
+        orderProcess();
+    </script>
+</body>
+</html>

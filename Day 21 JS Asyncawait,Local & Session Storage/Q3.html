@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Async Task 3</title>
+</head>
+<body>
+    <h2>Login Error Handling</h2>
+    <script>
+        async function loginUser(isLoggedIn) {
+            if (isLoggedIn) {
+                return "Login successful";
+            } else {
+                throw new Error("Invalid credentials");
+            }
+        }
+        async function checkLogin() {
+            try {
+                let result = await loginUser(false);
+                console.log(result);
+            } catch (error) {
+                console.log("Error: " + error.message);
+            }
+        }
+        checkLogin();
+    </script>
+</body>
+</html>
